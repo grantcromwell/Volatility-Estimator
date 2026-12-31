@@ -30,7 +30,7 @@ setup(
     description="Volatility estimator with industry-standard models (EWMA, GARCH) and advanced techniques",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/VolEstimator",
+    url="https://github.com/grantcromwell/Volatility-Estimator",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 5 - Production/Stable",
@@ -68,9 +68,9 @@ setup(
         "correlation-analysis",
     ],
     project_urls={
-        "Documentation": "https://github.com/yourusername/VolEstimator#readme",
-        "Source": "https://github.com/yourusername/VolEstimator",
-        "Tracker": "https://github.com/yourusername/VolEstimator/issues",
+        "Documentation": "https://github.com/grantcromwell/Volatility-Estimator#readme",
+        "Source": "https://github.com/grantcromwell/Volatility-Estimator",
+        "Tracker": "https://github.com/grantcromwell/Volatility-Estimator/issues",
     },
 )
 
